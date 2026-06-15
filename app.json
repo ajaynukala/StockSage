@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "StockSage",
+    "slug": "stocksage",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0B0E11"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.stocksage.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0B0E11"
+      },
+      "package": "com.stocksage.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "name": "StockSage — Indian Stock Market Guide"
+    },
+    "plugins": []
+  }
+}
